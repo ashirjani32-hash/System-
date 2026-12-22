@@ -1,0 +1,6 @@
+{
+  "name": "WinPocket PC",
+  "description": "A smooth Windows 11-style landscape desktop PC environment for Android with 21 built-in apps, real multi-window manager, virtual filesystem, Software Center, and live device telemetry.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

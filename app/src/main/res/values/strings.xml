@@ -1,0 +1,21 @@
+<resources>
+    <string name="app_name">WinPocket PC</string>
+    <string name="desc_start_menu">Open Start Menu</string>
+    <string name="desc_task_view">Open Task View</string>
+    <string name="desc_run_dialog">Open Run Command Dialog</string>
+    <string name="desc_virtual_mouse">Toggle Virtual Mouse Trackpad</string>
+    <string name="desc_quick_settings">Open Quick Settings</string>
+    <string name="desc_notifications">Open Calendar and Notifications</string>
+    <string name="desc_window_minimize">Minimize window</string>
+    <string name="desc_window_snap_left">Snap window left</string>
+    <string name="desc_window_snap_right">Snap window right</string>
+    <string name="desc_window_maximize">Maximize or restore window</string>
+    <string name="desc_window_close">Close window</string>
+    <string name="desc_window_resize">Resize window</string>
+    <string name="desc_wallpaper_bg">Desktop wallpaper</string>
+    <string name="desc_back">Back</string>
+    <string name="desc_forward">Forward</string>
+    <string name="desc_refresh">Refresh</string>
+    <string name="desc_home">Home</string>
+    <string name="desc_search">Search</string>
+</resources>
